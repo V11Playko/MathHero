@@ -1,0 +1,23 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #2196F3, #21CBF3);
+}
+
+.title-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.text-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: white;
+    -fx-opacity: 0.9;
+}
+
+.main-button {
+    -fx-font-size: 14px;
+    -fx-background-color: #FFEB3B;
+    -fx-text-fill: #000000;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
